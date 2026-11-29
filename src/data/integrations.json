@@ -244,5 +244,31 @@
     ],
     "monetization_angle": "Offer tiered pricing based on the number of active channels and issue creation volume.",
     "created_at": "2026-11-28T02:40:50.440314+00:00"
+  },
+  {
+    "slug": "zoom-to-hubspot-registrations",
+    "name": "Zoom to HubSpot Registration Sync",
+    "category": "CRM Automation",
+    "summary": "Automatically add Zoom meeting registrants to HubSpot as new contacts, keeping your CRM up-to-date without manual entry.",
+    "setup_steps": [
+      "Connect your Zoom account and grant registration access.",
+      "Link your HubSpot account and map registration fields to contact properties.",
+      "Enable the sync and set the desired frequency."
+    ],
+    "monetization_angle": "Charge a monthly subscription based on the number of contacts synced per month.",
+    "created_at": "2026-11-29T02:42:01.776872+00:00"
+  },
+  {
+    "slug": "shopify-to-quickbooks-inventory-sync",
+    "name": "Shopify to QuickBooks Inventory Sync",
+    "category": "E-commerce Accounting",
+    "summary": "Synchronize product inventory levels from Shopify to QuickBooks in real time, preventing overselling and simplifying bookkeeping.",
+    "setup_steps": [
+      "Authorize your Shopify store and select inventory data.",
+      "Connect QuickBooks and map Shopify SKUs to QuickBooks items.",
+      "Activate the live sync and configure threshold alerts."
+    ],
+    "monetization_angle": "Offer tiered pricing with higher limits on synced SKUs and premium support.",
+    "created_at": "2026-11-29T02:42:01.776903+00:00"
   }
 ]
