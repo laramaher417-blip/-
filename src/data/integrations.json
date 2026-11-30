@@ -270,5 +270,31 @@
     ],
     "monetization_angle": "Offer tiered pricing with higher limits on synced SKUs and premium support.",
     "created_at": "2026-11-29T02:42:01.776903+00:00"
+  },
+  {
+    "slug": "clickup-to-freshbooks-invoice-creation",
+    "name": "ClickUp to FreshBooks Invoice Creator",
+    "category": "Project Management to Accounting",
+    "summary": "Automatically generate FreshBooks invoices from completed ClickUp tasks, streamlining billing and reducing manual data entry.",
+    "setup_steps": [
+      "Connect ClickUp and FreshBooks via OAuth.",
+      "Map task fields to invoice line items.",
+      "Enable trigger to create invoices when tasks are marked complete."
+    ],
+    "monetization_angle": "Charge a subscription fee for each integration and offer premium features like recurring invoice templates.",
+    "created_at": "2026-11-30T02:49:55.515961+00:00"
+  },
+  {
+    "slug": "google-calendar-to-toggl-time-tracking",
+    "name": "Google Calendar to Toggl Time Tracker",
+    "category": "Calendar to Time Tracking",
+    "summary": "Sync Google Calendar events to Toggl, automatically starting and stopping timers based on event start and end times.",
+    "setup_steps": [
+      "Authenticate Google Calendar and Toggl accounts.",
+      "Define event types to track.",
+      "Activate the sync to auto-create time entries."
+    ],
+    "monetization_angle": "Offer a freemium model with limited events per month and charge for unlimited event sync and advanced reporting.",
+    "created_at": "2026-11-30T02:49:55.515992+00:00"
   }
 ]
