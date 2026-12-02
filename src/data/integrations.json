@@ -322,5 +322,31 @@
     ],
     "monetization_angle": "Subscription tiers based on sync frequency and number of products.",
     "created_at": "2026-12-01T03:42:45.790954+00:00"
+  },
+  {
+    "slug": "google-calendar-discord-meeting-reminder",
+    "name": "Google Calendar → Discord Meeting Reminder",
+    "category": "Calendar & Communication",
+    "summary": "Posts a timely reminder in a specified Discord channel before a scheduled Google Calendar event, ensuring participants never miss meetings.",
+    "setup_steps": [
+      "Connect your Google Calendar account and select the calendar to monitor.",
+      "Authorize Discord bot and specify the channel where reminders should appear.",
+      "Configure the lead‑time (e.g., 15 minutes) and message template for reminders."
+    ],
+    "monetization_angle": "Charge a monthly fee for advanced customization and multi‑channel support.",
+    "created_at": "2026-12-02T04:00:33.520613+00:00"
+  },
+  {
+    "slug": "airtable-slack-daily-digest",
+    "name": "Airtable → Slack Daily Digest",
+    "category": "Data & Communication",
+    "summary": "Aggregates new Airtable records each day and posts a concise summary to a Slack channel, keeping teams up‑to‑date without manual checks.",
+    "setup_steps": [
+      "Link your Airtable base and select the table to monitor.",
+      "Connect Slack and choose the target channel for the digest.",
+      "Set the frequency (daily) and define the fields to include in the summary."
+    ],
+    "monetization_angle": "Offer tiered plans based on record volume and custom formatting options.",
+    "created_at": "2026-12-02T04:00:33.520643+00:00"
   }
 ]
