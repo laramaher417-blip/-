@@ -348,5 +348,31 @@
     ],
     "monetization_angle": "Offer tiered plans based on record volume and custom formatting options.",
     "created_at": "2026-12-02T04:00:33.520643+00:00"
+  },
+  {
+    "slug": "github-issues-to-notion-database",
+    "name": "GitHub Issues → Notion Database Sync",
+    "category": "Project Management",
+    "summary": "Automatically copy new GitHub issues into a Notion database for centralized tracking and reporting.",
+    "setup_steps": [
+      "Connect your GitHub repo and Notion workspace via OAuth.",
+      "Map GitHub issue fields to Notion database columns.",
+      "Enable the sync and set a polling interval."
+    ],
+    "monetization_angle": "Charge a tiered subscription based on the number of synced repositories and sync frequency.",
+    "created_at": "2026-12-03T04:22:22.981851+00:00"
+  },
+  {
+    "slug": "mailchimp-to-hubspot-lead-enrichment",
+    "name": "Mailchimp → HubSpot Lead Enrichment",
+    "category": "Marketing Automation",
+    "summary": "Enrich new Mailchimp subscribers with HubSpot contact data and push them into HubSpot pipelines for targeted nurturing.",
+    "setup_steps": [
+      "Authorize Mailchimp and HubSpot accounts.",
+      "Select the Mailchimp audience and HubSpot list to sync.",
+      "Configure field mappings and enable real‑time enrichment."
+    ],
+    "monetization_angle": "Offer a per‑lead pricing model with a free tier for up to 500 monthly enrichments.",
+    "created_at": "2026-12-03T04:22:22.981886+00:00"
   }
 ]
