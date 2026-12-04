@@ -374,5 +374,31 @@
     ],
     "monetization_angle": "Offer a per‑lead pricing model with a free tier for up to 500 monthly enrichments.",
     "created_at": "2026-12-03T04:22:22.981886+00:00"
+  },
+  {
+    "slug": "hubspot-to-stripe-customer-sync",
+    "name": "HubSpot to Stripe Customer Sync",
+    "category": "Sales & Payments",
+    "summary": "Automatically creates or updates Stripe customer records when new contacts are added or qualified in HubSpot CRM. This ensures financial data consistency and enables seamless invoicing for sales teams.",
+    "setup_steps": [
+      "Connect HubSpot and Stripe API credentials in the dashboard.",
+      "Select the specific HubSpot contact properties to map to Stripe customer fields.",
+      "Activate the webhook listener to trigger sync events on contact creation or update."
+    ],
+    "monetization_angle": "Charge a monthly subscription based on the volume of synced contacts, targeting mid-market sales teams.",
+    "created_at": "2026-12-04T03:30:19.044847+00:00"
+  },
+  {
+    "slug": "framer-to-mailchimp-list-builder",
+    "name": "Framer to Mailchimp List Builder",
+    "category": "Marketing Automation",
+    "summary": "Captures leads from Framer website forms and instantly adds them to specific Mailchimp segments based on form metadata. This streamlines the lead capture workflow for designers and marketers using modern web builders.",
+    "setup_steps": [
+      "Authorize the integration with Framer and Mailchimp accounts.",
+      "Map Framer form fields to corresponding Mailchimp audience tags or segments.",
+      "Enable real-time syncing to push new subscribers to the designated lists."
+    ],
+    "monetization_angle": "Offer tiered pricing based on the number of active Framer sites or monthly form submissions processed.",
+    "created_at": "2026-12-04T03:30:19.044878+00:00"
   }
 ]
