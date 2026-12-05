@@ -400,5 +400,31 @@
     ],
     "monetization_angle": "Offer tiered pricing based on the number of active Framer sites or monthly form submissions processed.",
     "created_at": "2026-12-04T03:30:19.044878+00:00"
+  },
+  {
+    "slug": "google-sheets-trello-creator",
+    "name": "Google Sheets to Trello Card Creator",
+    "category": "Project Management",
+    "summary": "Automatically create Trello cards from rows in a Google Sheet, turning spreadsheet data into actionable tasks without manual copying.",
+    "setup_steps": [
+      "Connect your Google Sheets and Trello accounts via API tokens.",
+      "Map sheet columns (e.g., Title, Description, Due Date) to Trello card fields.",
+      "Choose a trigger (new row or update) to auto‑create or update cards in a selected board."
+    ],
+    "monetization_angle": "Charge a monthly fee based on the number of sync runs or a tiered plan for high‑volume users.",
+    "created_at": "2026-12-05T02:48:28.653829+00:00"
+  },
+  {
+    "slug": "discord-notion-meeting-notes",
+    "name": "Discord to Notion Meeting Notes",
+    "category": "Knowledge Management",
+    "summary": "Export a Discord channel’s conversation from a meeting into a structured Notion page, preserving timestamps, links, and attachments for easy reference.",
+    "setup_steps": [
+      "Authenticate Discord and Notion via OAuth to grant read/write access.",
+      "Select the Discord channel and time range to capture (e.g., last 30 minutes of a meeting).",
+      "Generate a formatted Notion page and push it to a chosen database or workspace."
+    ],
+    "monetization_angle": "Offer a freemium model with a paid tier for unlimited exports and advanced formatting options.",
+    "created_at": "2026-12-05T02:48:28.653859+00:00"
   }
 ]
